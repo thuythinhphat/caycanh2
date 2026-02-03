@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop Cây Cảnh</title>
+  <link href="styles/6.css" type="text/css" rel="stylesheet">
+	<script src="scripts/6.js" type="text/javascript"></script>
+</head>
+<body>
+
+<h2>🌱 Sản phẩm nổi bật</h2>
+
+<div class="products">
+  <div class="product">
+	   <img src="images/image-1697687280cay-kim-tien.jpg" alt="Cây Kim Tiền" width="120">
+    <h3>Cây Kim Tiền</h3>
+    <p>150000</p>
+    <button onclick="addToCart('Cây Kim Tiền', 150000)">Thêm vào giỏ</button>
+  </div>
+
+  <div class="product">
+	<img src="images/cay-luoi-ho-thai-vang-mini.jpg" alt="Cây Lưỡi Hổ" width="120">
+    <h3>Cây Lưỡi Hổ</h3>
+    <p>120000</p>
+    <button onclick="addToCart('Cây Lưỡi Hổ', 120000)">Thêm vào giỏ</button>
+  </div>
+
+  <div class="product">
+	   <img src="images/dac-diem-cay-duong-xi.jpg" alt="Cây Dương Xỉ" width="120">
+    <h3>Cây Dương Xỉ</h3>
+    <p>79000</p>
+    <button onclick="addToCart('Cây Dương Xỉ', 79000)">Thêm vào giỏ</button>
+  </div>
+
+  <div class="product">
+	   <img src="images/sen-da-mix-chau-lu-dat-nung-nho-3.jpg" alt="Cây Sen Đá" width="120">
+    <h3>Cây Sen Đá</h3>
+    <p>85000</p>
+    <button onclick="addToCart('Cây Sen Đá', 85000)">Thêm vào giỏ</button>
+  </div>
+	
+	<div class="product">
+	   <img src="images/cay song doi.jpg" alt="Cây Sống Đời" width="120">
+    <h3>Cây Sống Đời</h3>
+    <p>85000</p>
+    <button onclick="addToCart('Cây Sống Đời', 90000)">Thêm vào giỏ</button>
+  </div>
+</div>
+
+<hr>
+
+<h2>🛒 Giỏ hàng</h2>
+<ul id="cart"></ul>
+
+<h3>Tổng tiền: <span id="total">0</span> VNĐ</h3>
+
+<a href="thanh toan.html">🛒 THANH TOÁN </a>
+	
+
+<script src="script.js"></script>
+</body>
+</html>

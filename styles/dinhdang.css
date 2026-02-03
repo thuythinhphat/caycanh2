@@ -1,0 +1,168 @@
+@charset "utf-8";
+/* CSS Document */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f5f7f5;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2e7d32;
+    padding: 15px 50px;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+.logo img {
+	width: 50px;
+	height:auto;
+}
+.logo span{
+	font-size: 22px;
+	font-weight: bold;
+	color: white
+}
+.menu a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* ===== BANNER NGANG CHỈ CÓ HÌNH ===== */
+.banner {
+    width: 100%;
+}
+
+/* Khung banner */
+.banner-image {
+    width: 100%;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Hình banner */
+.banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+	object-position: center 65%;
+}
+
+/* Chữ đè lên banner */
+.banner-text {
+    position: absolute;
+    top: 36%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #1b5e20;
+	text-shadow: 0 3px 8px rgba(0,0,0,0.5);
+}
+.banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.banner-text h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.banner-text p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+
+/* CONTAINER */
+.container {
+    padding: 40px 60px;
+}
+
+.title {
+    margin-bottom: 30px;
+    color: #2e7d32;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-8px);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.price {
+    color: #e53935;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+/* FOOTER */
+.footer {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

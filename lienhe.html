@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+
+<script>
+	function sendFeedback() {
+  var fullname = document.getElementById("fullname").value;
+  var feedback = document.getElementById("feedback").value;
+
+  if (fullname == "" || feedback == "") {
+    alert("Vui lòng nhập đầy đủ thông tin góp ý.");
+  } else {
+    var link = "mailto:admin123456@gmail.com?subject=Góp ý từ " + fullname + "&body=" + feedback;
+    window.location.href = link;
+  }
+}
+
+function resetForm() {
+  document.getElementById("fullname").value = "";
+  document.getElementById("feedback").value = "";
+}
+	</script>
+	</head>
+<body>
+<table  border="1" align="center">
+	<form >
+		<tr>
+			 <td  class="form-gruop">
+			<h1 align="center"> PHIẾU LIÊN HỆ KHÁCH HÀNG</h1>
+		 		 
+			    <h3>HỌ VÀ TÊN:<input type="text" id="fullname" placeholder="">
+				
+					<h3>LIÊN HỆ SHOP:</h3>
+            
+                &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<textarea cols="50" rows="10" id="feedback"></textarea>
+				  <h3>
+					&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<button type="button" onClick="sendFeedback()"> GỦI ĐI</button>
+					  <button type="reset" onClick="resetForm()">NHẬP LẠI</button></h3>
+		  </td>
+			</tr>
+			</form>
+			</table>
+</body>
+</html>
